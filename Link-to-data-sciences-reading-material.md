@@ -6,3 +6,4 @@ Welcome to the pallav-l.github.io wiki!
 * [Data Science IPython notebooks](https://github.com/donnemartin/data-science-ipython-notebooks) 
 * [Data Sciences IDE](https://github.com/yhat/rodeo)
 * [Awesome Data Sciences Lists](https://github.com/okulbilisim/awesome-datascience)
+* [Data Camp Site](www.datacamp.com)
